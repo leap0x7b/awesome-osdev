@@ -38,7 +38,8 @@ List of resources and projects for operating system development.
 - 😀 [libheap](https://github.com/cute-engineering/libheap) - A simple heap allocation library for hobby operating systems.
 - 😀 [frigg](https://github.com/managarm/frigg) - Lightweight C++ utilities and algorithms for system programming
 - 😀 [lil](https://github.com/Matt8898/lil) - A lightweight Intel GPU library
-
+- 😀 [uACPI](https://github.com/uACPI/uACPI) - A portable and easy-to-integrate implementation of ACPI
+ 
 #### C Standard Libraries
 - 😀 [musl](https://musl.libc.org) - A lightweight C standard library designed for Linux, but should work in other operating systems with some modifications.
 - 😀 [Sortix libc](https://sortix.org/source/sortix/tree/master/libc) - The C standard library provided by Sortix. Even though it's designed for Sortix, it's easy to port and [supports over 70+ third-party software](https://gitlab.com/sortix/sortix/wikis/Ports).

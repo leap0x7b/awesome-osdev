@@ -30,6 +30,7 @@ List of resources and projects for operating system development.
 - 🙂 [nyx](https://github.com/nyx-org/nyx) - A simple operating system with a capability-based microkernel.
 - 😀 [Lemon OS](https://github.com/LemonOSProject/LemonOS) - Lemon OS is a UNIX-like 64-bit operating system written in C++.
 - 🙂 [Skylight](https://github.com/austanss/skylight) - A clean, well-written minimalist operating system designed to be used as an educational material for operating system development.
+- 🙂 [SimpleOS](https://github.com/zacharyr0th/SimpleOS) - Educational 32-bit x86 Unix-like OS in C and assembly with processes, virtual memory, syscalls, pipes, signals, a filesystem, shell, ISO build, and browser demo.
 - 😀 [SnowflakeOS](https://github.com/29jm/SnowflakeOS) - "It is very special"
 
 ### Libraries

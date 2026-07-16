@@ -1,5 +1,5 @@
 # Awesome OSDev [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-List of resources and projects for operating system development.
+List of resources and projects for operating system development
 
 ## Projects
 ### Indicators

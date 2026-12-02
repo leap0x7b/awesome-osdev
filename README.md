@@ -26,7 +26,8 @@ List of resources and projects for operating system development.
 - 😀 [Sortix](https://sortix.org) - Sortix is a small self-hosting operating-system aiming to be a clean and modern POSIX implementation.
 - 😀 [Aero](https://github.com/Andy-Python-Programmer/aero) - Aero is a new modern, experimental, unix-like operating system following the monolithic kernel design.
 - 😀 [FlorenceOS](https://github.com/FlorenceOS/Florence) - The Renaissance of Operating Systems
-- 😀 [duckOS](https://github.com/byteduck/duckOS) - A hobby UNIX-like OS with a graphical window manager for x86 computers.
+- 😀 [duckOS](https://github.com/byteduck/duckOS) - A hobby UNIX-like OS with a graphical window manager
+- 🙂 [Project Arctic](https://github.com/77450danik/project-arctic) - A hybrid Windows-compatible OS with zero `wineserver`: native PE execution, full in-kernel NT executive (`ntos` + `win32k`), and a Vulkan `dwm.exe` compositor on DRM/KMS. for x86 computers.
 - 🙂 [nyx](https://github.com/nyx-org/nyx) - A simple operating system with a capability-based microkernel.
 - 😀 [Lemon OS](https://github.com/LemonOSProject/LemonOS) - Lemon OS is a UNIX-like 64-bit operating system written in C++.
 - 🙂 [Skylight](https://github.com/austanss/skylight) - A clean, well-written minimalist operating system designed to be used as an educational material for operating system development.
